@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import Logo from "./assets/WhatsApp Image 2026-03-29 at 09.30.25.jpeg";
+import Logo from "./assets/Notes_230905_203554_page-0001";
 import "./App.css";
 
 export default function Portfolio() {
@@ -8,20 +8,20 @@ export default function Portfolio() {
   useEffect(() => {
     const lista = [
       {
-        nome: "Sistema de Triagem Inteligente",
-        descricao: "Aplicação que auxilia na classificação de risco de pacientes.",
-        link: "#"
-      },
-      {
-        nome: "Prontuário Eletrônico",
-        descricao: "Sistema para registro clínico digital.",
-        link: "#"
-      },
-      {
-        nome: "Monitoramento de Pacientes",
-        descricao: "Acompanhamento de sinais vitais em tempo real.",
-        link: "#"
-      }
+    nome: "Kadu Variedades",
+    descricao: "E-commerce para venda de produtos diversos, com foco em usabilidade e design moderno.",
+    link: "#"
+  },
+  {
+    nome: "Sistema de Registro Clínico",
+    descricao: "Sistema web para registro rápido e organizado de informações clínicas.",
+    link: "#"
+  },
+  {
+    nome: "Sistema de Vigilância de Sanitárias",
+    descricao: "Aplicação para monitoramento e controle de condições sanitárias em ambientes hospitalares.",
+    link: "#"
+  },
     ];
 
     setProjetos(lista);
@@ -31,7 +31,7 @@ export default function Portfolio() {
     <div>
       <header>
         <nav className="container">
-          <h1>Enf. Tech</h1>
+          <h1>Adriano Pereira</h1>
           <ul>
             <li><a href="#sobre">Sobre</a></li>
             <li><a href="#projetos">Projetos</a></li>
@@ -42,14 +42,14 @@ export default function Portfolio() {
 
       <section className="hero container">
         <img src={Logo} alt="Foto" className="foto" />
-        <h2>Enfermeira & Desenvolvedora</h2>
+        <h2>Desevolvedor</h2>
         <p>Unindo cuidado com tecnologia para transformar a saúde.</p>
       </section>
 
       <section id="sobre" className="container">
         <h2>Sobre Mim</h2>
         <p>
-          Sou enfermeira e desenvolvedora, criando soluções digitais para melhorar processos hospitalares.
+          Sou desenvolvedor , criando soluções digitais para melhorar processos hospitalares.
         </p>
       </section>
 
@@ -67,7 +67,7 @@ export default function Portfolio() {
       </section>
 
       <footer id="contato">
-        <p>© 2026 - Analice da Silva Carvalho Cruz </p>
+        <p>© 2026 - Adriano Pereira</p>
       </footer>
     </div>
   );
