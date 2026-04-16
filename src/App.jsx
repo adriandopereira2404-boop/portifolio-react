@@ -8,7 +8,7 @@ export default function Portfolio() {
   useEffect(() => {
     const lista = [
       {
-    nome: "Kadu Variedades",
+    nome: "Katu Variedades",
     descricao: "E-commerce para venda de produtos diversos, com foco em usabilidade e design moderno.",
     link: "#"
   },
